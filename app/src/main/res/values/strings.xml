@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">8</string>
     <string name="home_subtitle">Your glass journal for trading mastery</string>
-    <string name="today_pnl">Today\'s P&L</string>
+    <string name="today_pnl">Today\'s P&amp;L</string>
     <string name="win_rate">Win Rate</string>
     <string name="open_trades">Open Trades</string>
     <string name="account_balance">Account Balance</string>

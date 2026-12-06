@@ -68,8 +68,8 @@ dependencyResolutionManagement {
             library("junit", "junit:junit:4.13.2")
             library("androidx-junit", "androidx.test.ext:junit:1.2.1")
             library("androidx-espresso", "androidx.test.espresso:espresso-core:3.6.1")
-            library("androidx-compose-test", "androidx.compose.ui:ui-test-junit4:2024.10.00")
-            library("androidx-compose-test-manifest", "androidx.compose.ui:ui-test-manifest:2024.10.00")
+            library("androidx-compose-test", "androidx.compose.ui:ui-test-junit4:1.6.10")
+            library("androidx-compose-test-manifest", "androidx.compose.ui:ui-test-manifest:1.6.10")
             library("turbine", "app.cash.turbine:turbine:1.0.1")
             library("kotlinx-datetime", "org.jetbrains.kotlinx:kotlinx-datetime:0.6.0")
         }
