@@ -23,7 +23,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'gradle'
+          # cache: 'gradle' disabled - using custom cache step below with gradle.properties in key
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
