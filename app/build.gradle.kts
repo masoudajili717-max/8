@@ -63,7 +63,7 @@ android {
         kotlinCompilerExtensionVersion = "1.5.13"
     }
 
-    packagingOptions {
+    packaging {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1,LICENSE,LICENSE.txt,NOTICE,NOTICE.txt}"
         }
@@ -82,8 +82,6 @@ android {
 }
 
 dependencies {
-    val libs = rootProject.ext.get("libs") as org.gradle.api.artifacts.dsl.DependencyHandler
-
     // Core Android & Compose
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
@@ -148,11 +146,7 @@ dependencies {
     testImplementation(libs.turbine)
 }
 
-ksp {
-    arg("room.schemaLocation", "$projectDir/schemas")
-}
-
-tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
     kotlinOptions {
         freeCompilerArgs += listOf(
             "-Xopt-in=kotlin.RequiresOptIn",
