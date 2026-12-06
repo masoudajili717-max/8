@@ -1,18 +1,21 @@
 plugins {
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.0.0"
+    id("com.android.application") version "8.1.0" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.25" apply false
+    id("com.google.devtools.ksp") version "1.9.25-1.0.14" apply false
+    id("com.google.dagger.hilt.android") version "2.51.1" apply false
+    id("org.jetbrains.kotlin.plugin.serialization") version "1.9.25" apply false
 }
 
 buildscript {
     repositories {
-        mavenLocal()
         google()
         mavenCentral()
         gradlePluginPortal()
     }
     dependencies {
         classpath("com.android.tools.build:gradle:8.1.0")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.0")
-        classpath("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.0.0-1.0.13")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.25")
+        classpath("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:1.9.25-1.0.14")
         classpath("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
     }
 }
@@ -21,6 +24,7 @@ apply(plugin = "com.android.application")
 apply(plugin = "org.jetbrains.kotlin.android")
 apply(plugin = "com.google.devtools.ksp")
 apply(plugin = "com.google.dagger.hilt.android")
+apply(plugin = "org.jetbrains.kotlin.plugin.serialization")
 
 android {
     namespace = "com.eight.journal"
@@ -55,11 +59,14 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
-        freeCompilerArgs += listOf("-Xopt-in=kotlin.RequiresOptIn")
+        freeCompilerArgs += listOf(
+            "-Xopt-in=kotlin.RequiresOptIn",
+            "-language-version=1.9"
+        )
     }
 
     composeOptions {
-        kotlinCompilerExtensionVersion = "2.0.0"
+        kotlinCompilerExtensionVersion = "1.5.14"
     }
 
     packagingOptions {
