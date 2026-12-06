@@ -1,8 +1,9 @@
 plugins {
-    id("com.android.application") version "8.1.0" apply false
-    id("org.jetbrains.kotlin.android") version "1.9.20" apply false
-    id("com.google.dagger.hilt.android") version "2.51.1" apply false
-    id("org.jetbrains.kotlin.plugin.serialization") version "1.9.20" apply false
+    id("com.android.application") version "8.1.0"
+    id("org.jetbrains.kotlin.android") version "1.9.20"
+    id("com.google.devtools.ksp") version "1.9.20-1.0.14"
+    id("com.google.dagger.hilt.android") version "2.51.1"
+    id("org.jetbrains.kotlin.plugin.serialization") version "1.9.20"
 }
 
 buildscript {
@@ -18,12 +19,6 @@ buildscript {
         classpath("com.google.dagger:hilt-android-gradle-plugin:2.51.1")
     }
 }
-
-apply(plugin = "com.android.application")
-apply(plugin = "org.jetbrains.kotlin.android")
-apply(plugin = "com.google.devtools.ksp")
-apply(plugin = "com.google.dagger.hilt.android")
-apply(plugin = "org.jetbrains.kotlin.plugin.serialization")
 
 android {
     namespace = "com.eight.journal"
