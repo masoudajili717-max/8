@@ -15,7 +15,7 @@ pluginManagement {
     resolutionStrategy {
         eachPlugin {
             if (requested.id.id == "com.google.devtools.ksp") {
-                useModule("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.0.20-1.0.14")
+                useModule("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.0.0-1.0.13")
             }
         }
     }
@@ -39,7 +39,7 @@ dependencyResolutionManagement {
             library("androidx-core-ktx", "androidx.core:core-ktx:1.15.0")
             library("androidx-lifecycle-runtime-ktx", "androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
             library("androidx-activity-compose", "androidx.activity:activity-compose:1.9.3")
-            library("androidx-compose-bom", "androidx.compose:compose-bom:2024.10.00")
+            library("androidx-compose-bom", "androidx.compose:compose-bom:2024.09.00")
             library("androidx-compose-ui", "androidx.compose.ui:ui:2024.10.00")
             library("androidx-compose-ui-graphics", "androidx.compose.ui:ui-graphics:2024.10.00")
             library("androidx-compose-ui-tooling", "androidx.compose.ui:ui-tooling:2024.10.00")
