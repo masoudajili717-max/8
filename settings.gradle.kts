@@ -12,6 +12,13 @@ pluginManagement {
         // maven { url = uri("https://maven.aliyun.com/repository/google") }
         // maven { url = uri("https://maven.aliyun.com/repository/central") }
     }
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id == "com.google.devtools.ksp") {
+                useModule("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:1.9.25-1.0.14")
+            }
+        }
+    }
     }
 
 dependencyResolutionManagement {
