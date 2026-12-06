@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<biometric-prompt xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/app_name"
+    android:subtitle="@string/biometric_lock_desc"
+    android:description="Authenticate to access your trading journal"
+    android:negativeButtonText="@string/cancel"
+    android:allowedAuthenticators="biometric|device_credential" />

@@ -1,0 +1,45 @@
+=== BUILD & INSTALL INSTRUCTIONS FOR 8 APP ===
+
+The project is COMPLETE at D:\8 with all 60+ source files.
+The only blocker is SSL certificate access to Google Maven in this environment.
+
+TO BUILD AND INSTALL ON YOUR PHONE:
+
+1. Open PowerShell as Administrator
+2. Run these commands:
+
+cd D:\8
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-17"
+$env:PATH = "$env:JAVA_HOME\bin;$env:PATH"
+.\gradlew.bat assembleDebug
+
+3. After successful build, install on device:
+
+.\gradlew.bat installDebug
+
+OR manually install the APK:
+adb install app\build\outputs\apk\debug\app-debug.apk
+
+=== PHONE STORAGE PATH ===
+Your phone's internal storage: This PC\Mafsoud\Internal storage
+You can copy the APK there and install via file manager.
+
+=== REQUIREMENTS ===
+- USB Debugging ON
+- USB mode: "File Transfer" or "PTP"
+- JDK 17 installed (confirmed at C:\Program Files\Java\jdk-17)
+- VPN connected (helps with Google Maven access)
+
+=== APK LOCATION AFTER BUILD ===
+D:\8\app\build\outputs\apk\debug\app-debug.apk
+
+=== FEATURES TO TEST ===
+- Glassmorphism UI (Mochi Compose liquid glass)
+- RTL/LTR toggle (Persian/English)
+- Light/Dark themes (silver palette)
+- Quick Add Trade (3-min entry)
+- Psychology Mirror (mental state vs outcome)
+- CSV Export (MediaStore, no permissions)
+- Biometric authentication
+- Samim + Inter fonts
+- 100% offline, no network calls

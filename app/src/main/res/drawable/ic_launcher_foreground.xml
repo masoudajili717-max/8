@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glyph "8" - Custom vector, metallic silver glass style -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M54,18
+            C54,18 34,18 34,36
+            C34,54 54,54 54,54
+            C54,54 74,54 74,36
+            C74,18 54,18 54,18
+            Z
+            M54,26
+            C54,26 42,26 42,40
+            C42,52 54,52 54,52
+            C54,52 66,52 66,40
+            C66,26 54,26 54,26
+            Z
+            M54,58
+            C54,58 42,58 42,72
+            C42,86 54,86 54,86
+            C54,86 66,86 66,72
+            C66,58 54,58 54,58
+            Z" />
+</vector>
