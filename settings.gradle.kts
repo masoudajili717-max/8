@@ -1,20 +1,16 @@
 pluginManagement {
     repositories {
-        // Gradle Plugin Portal - یارب KSP، Hilt، یاهن‌یگالپ و Gradle
+        // ✅ Priority 1: Official sources (most reliable)
         gradlePluginPortal()
-
-        // Google Maven Mirrors (یارب AGP و Android Tools)
-        maven { url = uri("https://mirrors.huaweicloud.com/repository/maven/") }
-        maven { url = uri("https://maven.aliyun.com/repository/google") }
-        maven { url = uri("https://maven.aliyun.com/repository/central") }
-
-        // Maven Central Mirrors
-        maven { url = uri("https://mirrors.huaweicloud.com/repository/maven/") }
-        maven { url = uri("https://repo1.maven.org/maven2/") }
+        google()
         mavenCentral()
 
-        // Official (fallback - رگا VPN دنکی‌م راک دیراد)
-        google()
+        // ✅ Priority 2: Reliable Chinese mirrors (Huawei Cloud - stable)
+        maven { url = uri("https://mirrors.huaweicloud.com/repository/maven/") }
+
+        // ❌ REMOVED: Aliyun mirrors (returning 502 Bad Gateway)
+        // maven { url = uri("https://maven.aliyun.com/repository/google") }
+        // maven { url = uri("https://maven.aliyun.com/repository/central") }
     }
     resolutionStrategy {
         eachPlugin {
@@ -28,18 +24,15 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        // Maven Central Mirrors
-        maven { url = uri("https://mirrors.huaweicloud.com/repository/maven/") }
-        maven { url = uri("https://repo1.maven.org/maven2/") }
+        // ✅ Priority 1: Official sources
+        google()
         mavenCentral()
 
-        // Google Maven Mirrors (یارب androidx، room، compose، biometric، و... )
+        // ✅ Priority 2: Reliable mirrors
         maven { url = uri("https://mirrors.huaweicloud.com/repository/maven/") }
-        maven { url = uri("https://maven.aliyun.com/repository/google") }
-        maven { url = uri("https://maven.aliyun.com/repository/central") }
 
-        // Official fallbacks
-        google()
+        // ✅ Priority 3: Additional fallbacks
+        maven { url = uri("https://repo1.maven.org/maven2/") }
     }
     versionCatalogs {
         create("libs") {
