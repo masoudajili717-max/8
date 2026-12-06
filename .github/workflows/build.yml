@@ -3,7 +3,7 @@ name: Build APK
 on:
   push:
     branches: [ main, master ]
-  workflow_dispatch:  # اجازه اجرای دستی از تب Actions
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -28,9 +28,8 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
-          api-level: 36
-          ndk-version: r27c
-          build-tools-version: 36.0.0
+          cmdline-tools-version: 'latest'
+          accept-android-sdk-licenses: true
 
       - name: Cache Gradle packages
         uses: actions/cache@v4
